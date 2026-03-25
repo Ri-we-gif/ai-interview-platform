@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* 🔥 vertical alignment */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+    color: #667eea;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* Section Title (NEW 🔥) */
+.section-title {
+    margin-bottom: 25px; /* space below "Select Interview Role" */
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+    background: #667eea;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5a67d8;
+}
+
+/* Input */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Center box (login/register) */
+.auth-box {
+    width: 350px;
+    margin: 80px auto;
+}
+
+/* Dashboard grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px; /* 🔥 more space between cards */
+    margin-top: 10px; /* 🔥 space from heading */
+}
+
+/* Role Cards */
+.role-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    
+    display: flex;              /* 🔥 better spacing inside */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+    gap: 12px;                 /* 🔥 space between text & button */
+
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.role-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card Text */
+.role-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.role-card p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.role-card .btn {
+    margin-top: 10px;
+}
+
+/* Result */
+.score {
+    font-size: 28px;
+    color: green;
+    font-weight: bold;
+}
